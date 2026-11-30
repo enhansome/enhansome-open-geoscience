@@ -16,10 +16,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-07-21T09:10:54Z",
-            "open_issues": 158,
+            "open_issues": 157,
             "owner": "sshuair",
             "repo": "awesome-gis",
-            "stars": 5644,
+            "stars": 5646,
             "topics": [
               "awesome",
               "geo",
@@ -67,7 +67,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-10-13T01:46:49Z",
-            "open_issues": 3,
+            "open_issues": 4,
             "owner": "ESIPFed",
             "repo": "Awesome-Earth-Artificial-Intelligence",
             "stars": 255,
@@ -232,7 +232,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-08-26T10:16:00Z",
-            "open_issues": 8,
+            "open_issues": 9,
             "owner": "Open-Environmental-Science",
             "repo": "awesome-open-hydrology",
             "stars": 65,
@@ -339,7 +339,7 @@
                 "open_issues": 41,
                 "owner": "equinor",
                 "repo": "segyio",
-                "stars": 588,
+                "stars": 589,
                 "topics": [
                   "c",
                   "fast",
@@ -444,12 +444,33 @@
                 "open_issues": 14,
                 "owner": "sede-open",
                 "repo": "synthoseis",
-                "stars": 137,
+                "stars": 138,
                 "topics": [
                   "geological-modeling",
                   "geology",
                   "machine-learning"
                 ]
+              },
+              "first_seen": "2026-08-28T15:53:18.620Z"
+            },
+            {
+              "node_type": "item",
+              "title": "SeisComp",
+              "description": "Seismic observatory automation toolkit. Autodetection, storage, sharing, processing data and more.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The build environment for all SeisComP repositories. Includes the documentation.",
+                "homepage": null,
+                "id": 250227387,
+                "language": "C++",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-19T12:18:05Z",
+                "open_issues": 1,
+                "owner": "SeisComP",
+                "repo": "seiscomp",
+                "stars": 91,
+                "topics": []
               },
               "first_seen": "2026-08-28T15:53:18.620Z"
             },
@@ -476,27 +497,6 @@
                   "seismology",
                   "volcanology"
                 ]
-              },
-              "first_seen": "2026-08-28T15:53:18.620Z"
-            },
-            {
-              "node_type": "item",
-              "title": "SeisComp",
-              "description": "Seismic observatory automation toolkit. Autodetection, storage, sharing, processing data and more.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "The build environment for all SeisComP repositories. Includes the documentation.",
-                "homepage": null,
-                "id": 250227387,
-                "language": "C++",
-                "license": "NOASSERTION",
-                "last_commit": "2026-11-19T12:18:05Z",
-                "open_issues": 1,
-                "owner": "SeisComP",
-                "repo": "seiscomp",
-                "stars": 90,
-                "topics": []
               },
               "first_seen": "2026-08-28T15:53:18.620Z"
             },
@@ -916,7 +916,7 @@
                 "open_issues": 78,
                 "owner": "agilescientific",
                 "repo": "striplog",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "data-mining",
                   "data-science",
@@ -1088,7 +1088,7 @@
                 "open_issues": 12,
                 "owner": "gempy-project",
                 "repo": "gempy",
-                "stars": 1391,
+                "stars": 1393,
                 "topics": [
                   "bayesian",
                   "complex-geological-models",
@@ -1187,7 +1187,7 @@
                 "open_issues": 35,
                 "owner": "Loop3D",
                 "repo": "LoopStructural",
-                "stars": 306,
+                "stars": 308,
                 "topics": [
                   "3d-modelling",
                   "faults",
@@ -1260,6 +1260,40 @@
             },
             {
               "node_type": "item",
+              "title": "Basic Model Interface (BMI)",
+              "description": "A standardized set of functions for model-model and model-data coupling.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "The Basic Model Interface is a set of functions for coupling models to models and models to data",
+                "homepage": "https://bmi.csdms.io",
+                "id": 20540232,
+                "language": "TeX",
+                "license": "MIT",
+                "last_commit": "2026-11-16T21:17:26Z",
+                "open_issues": 50,
+                "owner": "csdms",
+                "repo": "bmi",
+                "stars": 59,
+                "topics": [
+                  "bmi",
+                  "c",
+                  "csdms",
+                  "cxx",
+                  "fortran",
+                  "geosciences",
+                  "interface",
+                  "java",
+                  "javascript",
+                  "julia",
+                  "numerical-modeling",
+                  "python"
+                ]
+              },
+              "first_seen": "2026-08-28T15:53:18.620Z"
+            },
+            {
+              "node_type": "item",
               "title": "PyMT",
               "description": "Python toolkit for coupling models and datasets that expose the Basic Model Interface (BMI).",
               "children": [],
@@ -1279,40 +1313,6 @@
                   "bmi",
                   "csdms",
                   "pymt",
-                  "python"
-                ]
-              },
-              "first_seen": "2026-08-28T15:53:18.620Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Basic Model Interface (BMI)",
-              "description": "A standardized set of functions for model-model and model-data coupling.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "The Basic Model Interface is a set of functions for coupling models to models and models to data",
-                "homepage": "https://bmi.csdms.io",
-                "id": 20540232,
-                "language": "TeX",
-                "license": "MIT",
-                "last_commit": "2026-11-16T21:17:26Z",
-                "open_issues": 50,
-                "owner": "csdms",
-                "repo": "bmi",
-                "stars": 58,
-                "topics": [
-                  "bmi",
-                  "c",
-                  "csdms",
-                  "cxx",
-                  "fortran",
-                  "geosciences",
-                  "interface",
-                  "java",
-                  "javascript",
-                  "julia",
-                  "numerical-modeling",
                   "python"
                 ]
               },
@@ -1492,8 +1492,8 @@
                 "id": 4335832,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T00:25:38Z",
-                "open_issues": 812,
+                "last_commit": "2026-11-30T14:39:34Z",
+                "open_issues": 815,
                 "owner": "OPM",
                 "repo": "ResInsight",
                 "stars": 223,
@@ -1714,7 +1714,7 @@
                 "open_issues": 28,
                 "owner": "mmaelicke",
                 "repo": "scikit-gstat",
-                "stars": 253,
+                "stars": 254,
                 "topics": [
                   "geostatistics",
                   "scikit",
@@ -1871,7 +1871,7 @@
                 "open_issues": 175,
                 "owner": "jblindsay",
                 "repo": "whitebox-tools",
-                "stars": 1230,
+                "stars": 1232,
                 "topics": [
                   "geomorphology",
                   "geomorphometry",
@@ -2156,8 +2156,8 @@
                 "id": 137172322,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T00:57:45Z",
-                "open_issues": 11,
+                "last_commit": "2026-11-30T02:34:56Z",
+                "open_issues": 9,
                 "owner": "morganjwilliams",
                 "repo": "pyrolite",
                 "stars": 179,
@@ -2626,6 +2626,39 @@
             },
             {
               "node_type": "item",
+              "title": "GeoVista",
+              "description": "Cartographic rendering and mesh analytics powered by PyVista.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Cartographic rendering and mesh analytics powered by PyVista 🌍",
+                "homepage": "https://geovista.readthedocs.io/",
+                "id": 366434296,
+                "language": "Python",
+                "license": "BSD-3-Clause",
+                "last_commit": "2026-11-30T12:51:50Z",
+                "open_issues": 85,
+                "owner": "bjlittle",
+                "repo": "geovista",
+                "stars": 235,
+                "topics": [
+                  "cartography",
+                  "curvilinear",
+                  "earth-science",
+                  "grid",
+                  "mesh",
+                  "python",
+                  "pyvista",
+                  "rectilinear",
+                  "ugrid",
+                  "unstructured",
+                  "vtk"
+                ]
+              },
+              "first_seen": "2026-08-28T15:53:18.620Z"
+            },
+            {
+              "node_type": "item",
               "title": "PVGeo",
               "description": "Data and model visualization in ParaView and Visualization Toolkit (VTK) via PyVista.",
               "children": [],
@@ -2653,39 +2686,6 @@
                   "python",
                   "visual-data-integration",
                   "visualization",
-                  "vtk"
-                ]
-              },
-              "first_seen": "2026-08-28T15:53:18.620Z"
-            },
-            {
-              "node_type": "item",
-              "title": "GeoVista",
-              "description": "Cartographic rendering and mesh analytics powered by PyVista.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Cartographic rendering and mesh analytics powered by PyVista 🌍",
-                "homepage": "https://geovista.readthedocs.io/",
-                "id": 366434296,
-                "language": "Python",
-                "license": "BSD-3-Clause",
-                "last_commit": "2026-11-29T07:07:35Z",
-                "open_issues": 86,
-                "owner": "bjlittle",
-                "repo": "geovista",
-                "stars": 234,
-                "topics": [
-                  "cartography",
-                  "curvilinear",
-                  "earth-science",
-                  "grid",
-                  "mesh",
-                  "python",
-                  "pyvista",
-                  "rectilinear",
-                  "ugrid",
-                  "unstructured",
                   "vtk"
                 ]
               },
@@ -2773,11 +2773,11 @@
                 "id": 187247007,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T22:34:50Z",
-                "open_issues": 738,
+                "last_commit": "2026-11-30T02:56:44Z",
+                "open_issues": 743,
                 "owner": "OSGeo",
                 "repo": "grass",
-                "stars": 1198,
+                "stars": 1199,
                 "topics": [
                   "arrays",
                   "data-science",
@@ -2841,8 +2841,8 @@
                 "id": 33455452,
                 "language": "C++",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T02:59:20Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-30T12:45:05Z",
+                "open_issues": 6,
                 "owner": "OpendTect",
                 "repo": "OpendTect",
                 "stars": 147,
@@ -3083,7 +3083,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T12:55:25.306Z",
+    "last_updated": "2026-11-30T14:52:35.150Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated from repositories that make our lives as geoscientists, hackers and data wranglers easier or just more awesome",
@@ -3092,10 +3092,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-18T06:19:27Z",
-      "open_issues": 16,
+      "open_issues": 18,
       "owner": "softwareunderground",
       "repo": "awesome-open-geoscience",
-      "stars": 1891,
+      "stars": 1892,
       "topics": [
         "awesome",
         "awesome-list",
